@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #EEF1EF;
+  --color-surface: #FFFFFF;
+  --color-ink: #16241F;
+  --color-ink-soft: #4B5854;
+  --color-muted: #6B7A76;
+  --color-border: #D8DEDC;
+  --color-brand: #2F6F5E;
+  --color-brand-dark: #1F4E42;
+  --color-brand-soft: #E4EEEA;
+  --color-accent: #D98E2B;
+  --color-accent-soft: #FBEEDA;
+  --color-danger: #B3432B;
+  --color-danger-soft: #F7E7E1;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background: var(--color-accent-soft);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
